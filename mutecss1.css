@@ -435,7 +435,7 @@ li.switcheroo__squircle::before,
 li.switcheroo__squircle::after{display:none!important}
 li.switcheroo__squircle:hover{background:rgba(255,255,255,.05)!important;transform:none!important}
 li.switcheroo__squircle.active{
-  background:linear-gradient(90deg,rgba(122,31,56,.32),transparent 85%)!important;
+  linear-gradient(90deg, color-mix(in srgb, var(--pc) 20%, transparent), transparent 85%)!important;
   cursor:auto;
 }
 .switcheroo__avatar{
@@ -500,7 +500,13 @@ li.switcheroo__squircle:hover .switcheroo__popper{color:#fff}
   transition:opacity .2s,border-color .2s,color .2s,background .2s;
 }
 li.switcheroo__squircle:hover .switcheroo__delete{opacity:1;transform:none!important}
-.switcheroo__delete:hover{border-color:#e0627a;color:#ff9db0;background:rgba(224,98,122,.12)!important}
+li.switcheroo__squircle:hover .switcheroo__delete {
+	opacity: 1;
+	transform: none !important;
+	border-color: var(--espi);
+	color: var(--l1);
+	background: color-mix(in srgb, var(--espi) 12%, transparent) !important;
+}
  
 /* botón "añadir cuenta" */
 li.switcheroo__squircle--button,
