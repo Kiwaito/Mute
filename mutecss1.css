@@ -354,7 +354,7 @@ a.notiffi_see_all:hover{border-color:var(--espi);background:rgba(122,31,56,.3)}
 /* ==========================================================================
    5 · MENÚ DE CAMBIO DE CUENTA (contenedor)
    ========================================================================== */
-.dropdown-content,{
+.dropdown-content, #myDropdown{
   display:none;
   position:absolute;
   top:calc(100% + 40px);
@@ -433,9 +433,9 @@ li.switcheroo__squircle{
 }
 li.switcheroo__squircle::before,
 li.switcheroo__squircle::after{display:none!important}
-li.switcheroo__squircle.active{
-  background:linear-gradient(90deg, color-mix(in srgb, var(--pc) 20%, transparent), transparent 85%)!important;
-  cursor:auto;
+li.switcheroo__squircle.active {
+    background: linear-gradient(90deg, color-mix(in srgb, var(--pc) 20%, transparent), transparent 85%) !important;
+    cursor: auto;
 }
 .switcheroo__avatar{
   width:44px!important;height:44px!important;
