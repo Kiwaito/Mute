@@ -434,7 +434,7 @@ li.switcheroo__squircle{
 li.switcheroo__squircle::before,
 li.switcheroo__squircle::after{display:none!important}
 li.switcheroo__squircle.active{
-  linear-gradient(90deg, color-mix(in srgb, var(--pc) 20%, transparent), transparent 85%)!important;
+  background:linear-gradient(90deg, color-mix(in srgb, var(--pc) 20%, transparent), transparent 85%)!important;
   cursor:auto;
 }
 .switcheroo__avatar{
