@@ -209,10 +209,7 @@
 .mute-aviso br { display: none; }
 
 
-.mute-aviso a,
-.mute-aviso a:link,
-.mute-aviso a:visited,
-.mute-aviso a:hover {
+.mute-aviso a {
   background-image: none !important;
   border: 0;
   text-decoration: none !important;
