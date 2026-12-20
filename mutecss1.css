@@ -26,7 +26,7 @@
   transition:color .25s,border-color .25s,background .25s;
 }
 #notiffi_button:hover{color:var(--l1);border-color:var(--border);background:rgba(255,255,255,.03)}
-/* icono de campana dibujado con máscara (no depende de ninguna fuente de iconos) */
+
 #notiffi_button::before{
   content:"";
   width:19px;height:19px;
@@ -39,7 +39,6 @@
   position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;
   clip:rect(0 0 0 0);white-space:nowrap;border:0;
 }
-/* punto de "tienes notificaciones sin leer" */
 .unread_count{
   position:absolute;
   top:8px;right:9px;
@@ -58,7 +57,6 @@
 .unread_count:empty{transform:scale(0);opacity:0;animation:none}
 @keyframes nvPulse{50%{transform:scale(1.25);opacity:.75}}
  
-
 #notiffi_panel{
   position:absolute;
   top:calc(100% + 18px);
@@ -82,8 +80,6 @@
   transition:opacity .25s ease,transform .25s ease,visibility .25s;
 }
 #notiffi_panel.open{opacity:1;visibility:visible;transform:none;right:0}
- 
-/* título del panel */
 #notiffi_panel::before{
   content:"Notificaciones";
   display:block;
@@ -91,8 +87,6 @@
   font:italic 500 25px/1 'Playfair Display';
   color:var(--l1);
 }
- 
-/* lista con scroll */
 .all_notifications{
   display:block;
   max-height:392px;
@@ -126,7 +120,6 @@
 	color: var(--l3);
 }
  
-/* ---- cada notificación ---- */
 .notification{
   position:relative;
   display:grid;
@@ -147,7 +140,6 @@
 .notification.unread:hover{background:linear-gradient(90deg,rgba(122,31,56,.46),rgba(255,255,255,.03))}
 @keyframes nvIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
  
-/* punto rosa de no leída (se oculta al pasar el cursor para dejar ver la X) */
 .notification.unread::after{
   content:"";
   position:absolute;
@@ -160,7 +152,6 @@
 }
 .notification.unread:hover::after{opacity:0}
  
-/* avatar + insignia del tipo */
 .notif_details{position:relative;align-self:start}
 .notif_avatar{
   width:44px;height:44px;
@@ -186,7 +177,6 @@
 }
 .notification.unread .notif_icon{background:var(--g3);color:var(--espi)}
  
-/* texto y hora */
 .notif_content{
   display:block;
   width:auto;
@@ -227,7 +217,6 @@
 .notif_close:hover,.alert_close:hover{border-color:#e0627a;color:#ff9db0;background:rgba(224,98,122,.12)}
 .alert_close{opacity:1}
  
-/* ---- pie del panel ---- */
 .notiffi_manage{box-sizing: border-box;
   width:100%;
   display:flex;
@@ -273,7 +262,6 @@ a.notiffi_see_all{
 }
 a.notiffi_see_all:hover{border-color:var(--espi);background:rgba(122,31,56,.3)}
  
-/* ---- aviso emergente de una nueva notificación ---- */
 .notification.alert{
   position:fixed;
   right:20px;bottom:20px;
@@ -294,10 +282,7 @@ a.notiffi_see_all:hover{border-color:var(--espi);background:rgba(122,31,56,.3)}
 }
 .notification.alert.up{transform:none;opacity:1;filter:blur(0)}
 .notification.alert::after{content:none}
- 
-/* ==========================================================================
-   4 · AVATAR DEL USUARIO + BOTÓN DE CUENTAS
-   ========================================================================== */
+
 .bienvenidanavbar{display:flex;align-items:center;margin:0}
 .bienvenidanavbar avatal{display:flex;align-items:center;gap:10px}
 .bienvenidanavbar a{display:block;line-height:0}
@@ -311,7 +296,6 @@ a.notiffi_see_all:hover{border-color:var(--espi);background:rgba(122,31,56,.3)}
 	transition: box-shadow .25s;
 }
 .bienvenidanavbar a:hover img{box-shadow:0 0 0 2px var(--g1),0 0 0 3px var(--espi)}
-/* el nombre de usuario se oculta visualmente; quita esta regla para mostrarlo */
 .bienvenidanavbar a:nth-of-type(2){
   position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;
   clip:rect(0 0 0 0);white-space:nowrap;
@@ -351,9 +335,6 @@ a.notiffi_see_all:hover{border-color:var(--espi);background:rgba(122,31,56,.3)}
 .dropdown:has(.dropdown-content.show) .dropbtn{color:var(--l1);border-color:var(--espi)}
 .dropdown:has(.dropdown-content.show) .dropbtn::after{transform:rotate(180deg)}
  
-/* ==========================================================================
-   5 · MENÚ DE CAMBIO DE CUENTA (contenedor)
-   ========================================================================== */
 .dropdown-content, #myDropdown{
   display:none;
   position:absolute;
@@ -371,10 +352,7 @@ a.notiffi_see_all:hover{border-color:var(--espi);background:rgba(122,31,56,.3)}
 }
 .dropdown-content.show,#myDropdown.show{display:block;animation:nvDrop .25s ease}
 @keyframes nvDrop{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
- 
-/* ==========================================================================
-   6 · SWITCHEROO (lista de cuentas)
-   ========================================================================== */
+
 .switcheroo,
 .switcheroo[direction="vertical"],
 .switcheroo[position="top"],
@@ -412,7 +390,7 @@ a.notiffi_see_all:hover{border-color:var(--espi);background:rgba(122,31,56,.3)}
   list-style:none;
 }
  
-/* cada cuenta */
+
 li.switcheroo__squircle{
   position:relative;
   display:grid!important;
@@ -480,8 +458,7 @@ li.switcheroo__squircle.active .switcheroo__popper::after{
   color:var(--espi);
 }
 li.switcheroo__squircle:hover .switcheroo__popper{color:#fff}
- 
-/* botón de eliminar cuenta */
+
 .switcheroo__delete{
   position:static!important;
   top:auto!important;right:auto!important;
@@ -507,7 +484,6 @@ li.switcheroo__squircle:hover .switcheroo__delete {
 	background: color-mix(in srgb, var(--espi) 12%, transparent) !important;
 }
  
-/* botón "añadir cuenta" */
 li.switcheroo__squircle--button,
 li.switcheroo__squircle.switcheroo__squircle--button{
   display:flex!important;
@@ -535,14 +511,10 @@ li.switcheroo__squircle.switcheroo__squircle--button .switcheroo__popper{
   text-align:center;
   color:inherit;
 }
- 
-/* barra de scroll del menú */
+
 .switcheroo::-webkit-scrollbar{width:6px}
 .switcheroo::-webkit-scrollbar-thumb{background:var(--l2);border-radius:20px}
  
-/* ==========================================================================
-   7 · VENTANA PARA AÑADIR CUENTA (Monomer)
-   ========================================================================== */
 .monomer-overlay{
   position:fixed;inset:0;
   z-index:9998;
@@ -627,9 +599,6 @@ li.switcheroo__squircle.switcheroo__squircle--button .switcheroo__popper{
 }
 .switcheroo__form-button:hover{filter:brightness(1.15);background:linear-gradient(120deg,var(--pc),var(--pc2))}
  
-/* ==========================================================================
-   8 · ENLACES DE LA BARRA (#no-bar) Y AVISO DE MENSAJE PRIVADO NUEVO
-   ========================================================================== */
 #no-bar .navlinks,#no-bar ul.linklist{list-style:none;margin:0;padding:0;display:flex;align-items:center}
 #no-bar li{list-style:none;display:flex;align-items:center;gap:2px}
 #no-bar a{
@@ -644,7 +613,6 @@ li.switcheroo__squircle.switcheroo__squircle--button .switcheroo__popper{
 }
 #no-bar a:hover{color:var(--l1);background:rgba(255,255,255,.04)}
  
-/* aviso de mensaje privado nuevo: pasa a ser un puntito rosa junto al enlace */
 span.new-message{
   display:inline-block;
   position:static;
@@ -657,10 +625,6 @@ span.new-message{
   animation:nvPulse 1.6s ease-in-out infinite;
 }
 span.new-message::before,span.new-message::after{content:none!important;display:none!important}
-
-
-
-
 
 
 :root {
@@ -849,9 +813,9 @@ span.new-message::before,span.new-message::after{content:none!important;display:
   --truesight-normal-font:300 normal 12px var(--pop), 'Arial', sans-serif;
 }
 
-/* ---------- caja ---------- */
+
 #truesight{
-  --ts-ac:var(--espi);                 /* color de borde y flechita */
+  --ts-ac:var(--espi);
   box-shadow:0 8px 24px rgba(0,0,0,.6);
   text-align:center;
   line-height:1.45;
@@ -859,7 +823,7 @@ span.new-message::before,span.new-message::after{content:none!important;display:
 #truesight[style*="--group:"]:not(.important){--ts-ac:var(--group)}
 #truesight:not(.important){border-color:var(--ts-ac)}
 
-/* ---------- título: centrado con línea debajo ---------- */
+
 #truesight .ts-head{
   margin:0;
   padding:0 0 6px;
@@ -868,17 +832,15 @@ span.new-message::before,span.new-message::after{content:none!important;display:
   line-height:1.2;
 }
 
-/* ---------- descripción: centrada ---------- */
 #truesight .ts-text{
   padding-top:6px;
   text-align:center;
   text-align-last:center;
   line-height:1.45;
 }
-/* si no hay título, sin el hueco de arriba */
+
 #truesight .ts-text:first-child{padding-top:0}
 
-/* ---------- flechita (apunta hacia abajo) ---------- */
 #truesight::after{
   content:"";
   position:absolute;
@@ -895,7 +857,6 @@ span.new-message::before,span.new-message::after{content:none!important;display:
 }
 
 
-/* BASE ****************************************************************************************************/
 #main-content>div[style="overflow:visible"] { display:none!important;}
 body { margin-left: 0px; width: 100%; box-sizing: border-box; color: var(--l1); text-align: justify; font-family: calibri; font-size: 14px; background: radial-gradient(circle at 50% 170%, var(--pc), transparent 50%), linear-gradient(180deg, var(--g1) 30%, color-mix(in srgb, var(--pc) 50%, var(--g1))); background-size: cover; background-repeat: no-repeat; background-attachment: fixed; }
 #wrap {width: 1200px;margin: 0px auto;box-sizing: border-box;}
@@ -905,14 +866,12 @@ a {text-decoration: none;color: var(--pc);}
 #main-content>div[style="overflow:visible"] { display:none!important;}
 html {scroll-behavior: smooth;}
 
-/* Scroll */
 body::-webkit-scrollbar {width:5px;}
 body::-webkit-scrollbar-thumb {background: linear-gradient(63deg,var(--pc) 0%,var(--g2) 100%)!important;}
 ::-webkit-scrollbar {height:5px;width:5px;background:var(--g2)!important} 
 ::-webkit-scrollbar-thumb {background: linear-gradient(63deg,var(--pc) 0%,var(--g2) 100%);border-radius: 5px;} 
 html {scrollbar-width: thin;scrollbar-color: var(--pc) var(--g2);}
 
-/*HEADER */
 .mhb {
 	background: radial-gradient(circle at 10% 10%,color-mix(in srgb,var(--pc) 10%,transparent),transparent 80%),linear-gradient(160deg,var(--g1) 50%,color-mix(in srgb,var(--pc) 20%,var(--g1)));
 	height: 450px;
@@ -999,7 +958,6 @@ html {scrollbar-width: thin;scrollbar-color: var(--pc) var(--g2);}
 	right: 100px;
 }
 
-/*Nav bar*/
 #no-bar, #mv-bar a img, #fa_toolbar {
 	display: none;
 }
@@ -1091,7 +1049,6 @@ html {scrollbar-width: thin;scrollbar-color: var(--pc) var(--g2);}
 	transform: translateY(0) scale(.96);
 }
 
-/* TABLON */
 .mtb {
 	background: linear-gradient(160deg,#1c1316 0%,var(--g1) 45%,#1a1214 100%);
 	border: 1px solid var(--border);
@@ -1345,13 +1302,9 @@ li.row::marker {
 	letter-spacing: -2px;
 	text-decoration: none;
 	display: inline-block;
-
-	/* Anula el degradado del efecto general */
 	background: none;
 	-webkit-background-clip: border-box;
 	background-clip: border-box;
-
-	/* Clave: sin esto, el color nunca se ve */
 	-webkit-text-fill-color: var(--l1);
 	color: var(--l1);
 
@@ -1365,14 +1318,13 @@ li.row::marker {
 .row.s1 .subna a:hover {
 	-webkit-text-fill-color: color-mix(in srgb, var(--pc) 55%, white);
 	color: color-mix(in srgb, var(--pc) 55%, white);
-	letter-spacing: -2px; /* mantiene el espaciado, sin "respirar" */
+	letter-spacing: -2px;
 	background: none;
 	filter: none;
 	text-shadow:
 		0 0 30px color-mix(in srgb, var(--pc) 55%, transparent),
 		0 0 70px color-mix(in srgb, var(--pc) 30%, transparent);
 }
-
 
 
 .sdtx {
