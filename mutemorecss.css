@@ -84,7 +84,6 @@
     flex-direction: row-reverse;
 }
 
-/* ---------- Columna lateral: imagen + datos ---------- */
 .pg-lateral {
     flex: 0 0 40%;
     min-width: 0;
@@ -93,7 +92,6 @@
     gap: 12px;
 }
 
-/* ---------- Imagen ---------- */
 .pg-foto {
     position: relative;
     width: 100%;
@@ -139,7 +137,6 @@
     backdrop-filter: blur(4px);
 }
 
-/* ---------- Texto ---------- */
 .pg-info {
     flex: 1;
     min-width: 0;
@@ -200,7 +197,6 @@
     word-break: normal;
 }
 
-/* ---------- Datos rápidos ---------- */
 .pg-datos {
     display: flex;
     flex-wrap: wrap;
@@ -234,8 +230,7 @@
     white-space: normal !important;
 }
 
-.pg-lateral,
-.pg-info {
+.pg-lateral, .pg-info {
     min-width: 0;
     max-width: 100%;
 }
@@ -247,14 +242,10 @@
     max-width: 100%;
 }
 
-/* ==========================================================
-   BORRADORES DE MENSAJES / TEMAS
-   ========================================================== */
 thead th:first-child,
 tr.row2 td:first-child {
     display: none;
 }
-/* ===== Pestañas superiores ===== */
 body:has(.drafts-list) #tabs ul {
   display: flex;
   flex-wrap: wrap;
@@ -292,7 +283,6 @@ body:has(.drafts-list) #tabs li.activetab a {
   color: var(--l1);
 }
 
-/* ===== Contenedor general ===== */
 body:has(.drafts-list) .panel.row3 {
   margin-bottom: 15px;
   padding: 10px 24px 24px;
@@ -304,7 +294,6 @@ body:has(.drafts-list) .panel.row3 {
 body:has(.drafts-list) .corners-top,
 body:has(.drafts-list) .corners-bottom { display: none; }
 
-/* ===== Título ===== */
 .drafts-list h1.page-title {
   margin: 12px 0 14px;
   padding-bottom: 10px;
@@ -317,7 +306,6 @@ body:has(.drafts-list) .corners-bottom { display: none; }
   line-height: 1.1;
 }
 
-/* ===== Tarjeta de la tabla ===== */
 .drafts-list .panel {
   margin: 0;
   padding: 6px 20px 14px;
@@ -328,7 +316,6 @@ body:has(.drafts-list) .corners-bottom { display: none; }
 }
 .drafts-list .panel .inner { background: none; padding: 0; }
 
-/* ===== Tabla ===== */
 .drafts-list table.table1 {
   width: 100%;
   border-collapse: collapse;
@@ -371,7 +358,6 @@ body:has(.drafts-list) .corners-bottom { display: none; }
 }
 .drafts-list table.table1 tbody tr:last-child td { border-bottom: 0; }
 
-/* Texto del borrador: una línea con puntos suspensivos */
 .drafts-list table.table1 tbody td:first-child {
   max-width: 220px;
   overflow: hidden;
@@ -380,7 +366,6 @@ body:has(.drafts-list) .corners-bottom { display: none; }
   color: var(--l1);
 }
 
-/* Enlaces de tema y foro */
 .drafts-list a.topictitle {
   color: var(--l1);
   font-size: 12px;
@@ -408,7 +393,6 @@ body:has(.drafts-list) .corners-bottom { display: none; }
   white-space: nowrap;
 }
 
-/* Enlace "Modificar" como botoncito */
 .drafts-list td.posts a:not(.postdetails) {
   display: inline-block;
   padding: 6px 12px;
@@ -428,7 +412,6 @@ body:has(.drafts-list) .corners-bottom { display: none; }
   box-shadow: 0 4px 12px rgba(102, 25, 43, .4);
 }
 
-/* ===== Checkbox personalizado ===== */
 .drafts-list input[type="checkbox"] {
   -webkit-appearance: none;
   appearance: none;
@@ -458,13 +441,12 @@ body:has(.drafts-list) .corners-bottom { display: none; }
   transform: rotate(-45deg);
 }
 
-/* ===== Marcar todos / Desmarcar todos ===== */
 .drafts-list .panel p.right-box {
   display: flex;
   justify-content: flex-end;
   gap: 8px; width: auto;
   margin: 24px 0 0;
-  font-size: 0;                 /* oculta el "::" entre los enlaces */
+  font-size: 0;
 }
 .drafts-list .panel p.right-box a {
   padding: 5px 11px;
@@ -478,7 +460,6 @@ body:has(.drafts-list) .corners-bottom { display: none; }
 }
 .drafts-list .panel p.right-box a:hover { color: var(--l1); border-color: var(--pc2); }
 
-/* ===== Botón de suprimir ===== */
 .drafts-list fieldset.submit-buttons {
   display: flex;
   gap: 8px;
@@ -519,14 +500,10 @@ display:none;
 
 .derenavbar {width: 190px!important;}
 
-/* =====================================================
-   SEGUIMIENTO DE ROLES · desplegable bajo el botón
-   (sin fondo oscuro, igual que el de notificaciones)
-   ===================================================== */
 .seg-pie:has(.seg-nota:empty) {
   display: none;
 }
-/* ===== BOTÓN (déjalo como lo tenías) ===== */
+
 .seg-btn {
   position: relative;
   display: grid;
@@ -550,19 +527,14 @@ display:none;
   background: rgba(255, 255, 255, .03);
 }
 
-
-/* ===== CONTENEDOR (ancla del desplegable) ===== */
 .seg-wrap {
   position: relative;
   display: inline-block;margin-right: -5px;
 }
-
-
-/* ===== DESPLEGABLE ===== */
 .seg-drop {
   position: absolute;
   top: calc(100% + 16px);
-  right: -70px;                 /* ajusta para alinearlo con el botón */
+  right: -70px;      
   width: 370px;
   max-width: calc(100vw - 20px);
   display: none;
@@ -590,7 +562,6 @@ display:none;
 }
 
 
-/* ===== CABECERA ===== */
 .seg-head {
   display: flex;
   align-items: center;
@@ -628,8 +599,6 @@ display:none;
   transform: rotate(180deg);
 }
 
-
-/* ===== RESUMEN (también sirve de filtro) ===== */
 .seg-resumen {
   display: flex;
   gap: 8px;
@@ -679,8 +648,6 @@ display:none;
   color: var(--l1);
 }
 
-
-/* ===== LISTA ===== */
 .seg-drop .seg-lista {
   list-style: none;
   margin: 0;
@@ -706,13 +673,11 @@ display:none;
   background: rgba(255, 255, 255, .025);
 }
 
-/* Filtros (los pone el JS con data-filtro) */
 .seg-drop .seg-lista[data-filtro="responder"] .bl-item:not(.responder):not(.bl-msg),
 .seg-drop .seg-lista[data-filtro="espera"] .bl-item:not(.espera):not(.bl-msg) {
   display: none;
 }
 
-/* Icono redondo con el estado */
 .seg-drop .bl-ic {
   flex-shrink: 0;
   width: 34px;
@@ -737,7 +702,6 @@ display:none;
   border-color: rgba(125, 138, 106, .35);
 }
 
-/* Texto */
 .seg-drop .bl-tx {
   min-width: 0;
   display: flex;
@@ -774,15 +738,12 @@ display:none;
 .seg-drop .bl-estado.responder { color: var(--espi); }
 .seg-drop .bl-estado.espera { color: #a4aa91; }
 
-/* Mensajes (cargando, vacío, sin sesión) */
 .seg-drop .bl-msg {
   justify-content: center;
   text-align: center;
   padding: 26px 18px;
 }
 
-
-/* ===== PIE ===== */
 .seg-pie {
   display: flex;
   align-items: center;
@@ -795,10 +756,6 @@ display:none;
 }
 
 .seg-nota { min-height: 14px; }
-
-
-
-
 
 
 #tagForm .threadtag em {
@@ -926,19 +883,12 @@ display:none;
     opacity: .75;
 }
 
-/* Ocultar pestañas del perfil */
 #tabs li:has(a[href*="page_profil=friendsfoes"]),
 #tabs li:has(a[href*="page_profil=followers"]),
 #tabs li:has(a[href*="search_id=favouritesearch"]) {
     display: none !important;
 }
 
-
-/* ==========================================================
-   NOTIFICACIONES  (/profile?mode=editprofile&page_profil=notifications)
-   ========================================================== */
-
-/* ===== Tabs ===== */
 body:has(form[name="notif_opts"]) #tabs ul {
 	display: flex !important;
 	flex-wrap: wrap;
@@ -981,7 +931,6 @@ background: var(--pc) !important;
   color: var(--l1) !important;
 }
 
-/* ===== Contenedor ===== */
 body:has(form[name="notif_opts"]) #cp-main {
 	--ac: var(--pj, var(--pc2));
 	font-family: var(--pop), sans-serif;
@@ -1007,7 +956,6 @@ body:has(form[name="notif_opts"]) #cp-main fieldset:not(.submit-buttons) {
 	margin: 0 !important;
 }
 
-/* ===== Títulos ===== */
 body:has(form[name="notif_opts"]) #cp-main h1.page-title {
 	border: 0 !important;
 	border-bottom: 1px solid var(--border) !important;
@@ -1021,7 +969,6 @@ body:has(form[name="notif_opts"]) #cp-main h1.page-title {
 	padding: 0 0 8px !important;
 }
 
-/* ===== Tablas como tarjeta ===== */
 body:has(form[name="notif_opts"]) #cp-main table.table1 {
 	width: 100% !important;
 	border-collapse: separate !important;
@@ -1039,7 +986,6 @@ body:has(form[name="notif_opts"]) #cp-main table.table1:hover {
 	box-shadow: 0 8px 22px color-mix(in srgb, var(--ac) 12%, transparent);
 }
 
-/* Cabecera */
 body:has(form[name="notif_opts"]) #cp-main table.table1 thead th {
 	background: rgba(0, 0, 0, .25) !important;
 	border: 0 !important;
@@ -1054,8 +1000,6 @@ body:has(form[name="notif_opts"]) #cp-main table.table1 thead th {
 	text-align: center;
 }
 body:has(form[name="notif_opts"]) #cp-main table.table1 thead th:first-child { text-align: left; }
-
-/* Celdas */
 body:has(form[name="notif_opts"]) #cp-main table.table1 td {
 	background: none !important;
 	border: 0 !important;
@@ -1073,7 +1017,6 @@ body:has(form[name="notif_opts"]) #cp-main table.table1 tbody tr:hover td {
 }
 body:has(form[name="notif_opts"]) #cp-main table.table1 td[align="middle"] { text-align: center; }
 
-/* Enlaces dentro de las notificaciones */
 body:has(form[name="notif_opts"]) #cp-main table.table1 td a {
 	background-image: none;
 	border: 0;
@@ -1083,7 +1026,6 @@ body:has(form[name="notif_opts"]) #cp-main table.table1 td a {
 }
 body:has(form[name="notif_opts"]) #cp-main table.table1 td a:hover { color: var(--l1); }
 
-/* ===== Lista de notificaciones: fecha como chip ===== */
 body:has(form[name="notif_opts"]) .cp_notifs table.table1 td:nth-child(2) {
 	color: var(--l3);
 	font-size: 11px;
@@ -1100,7 +1042,6 @@ body:has(form[name="notif_opts"]) .cp_notifs table.table1 td:nth-child(2)::befor
 	vertical-align: middle;
 }
 
-/* ===== Checkbox personalizado ===== */
 body:has(form[name="notif_opts"]) #cp-main input[type="checkbox"] {
 	appearance: none;
 	-webkit-appearance: none;
@@ -1132,7 +1073,6 @@ body:has(form[name="notif_opts"]) #cp-main input[type="checkbox"]:checked {
 }
 body:has(form[name="notif_opts"]) #cp-main input[type="checkbox"]:checked::after { transform: scale(1); }
 
-/* Deshabilitados (no disponibles) */
 body:has(form[name="notif_opts"]) #cp-main input[type="checkbox"]:disabled {
 	opacity: .25;
 	cursor: not-allowed;
@@ -1140,7 +1080,6 @@ body:has(form[name="notif_opts"]) #cp-main input[type="checkbox"]:disabled {
 }
 body:has(form[name="notif_opts"]) #cp-main input[type="checkbox"]:disabled:hover { border-color: var(--border); }
 
-/* ===== Marcar todos / Desmarcar todos ===== */
 body:has(form[name="notif_opts"]) #cp-main p.right-box {
 	margin: 10px 0 14px;
 	text-align: right;
@@ -1164,7 +1103,6 @@ body:has(form[name="notif_opts"]) #cp-main p.right-box a:hover {
 	color: var(--l1);
 }
 
-/* ===== Botones ===== */
 body:has(form[name="notif_opts"]) #cp-main fieldset.submit-buttons {
 	margin: 0 0 30px !important;
 	gap: 10px;
@@ -1186,7 +1124,6 @@ body:has(form[name="notif_opts"]) #cp-main input.button1:hover {
 	filter: brightness(1.15);
 }
 
-/* "Borrar" normal más discreto, "Borrar Todo" destacado */
 body:has(form[name="notif_opts"]) #cp-main input.button1[name="delete"] {
 	background: rgba(0, 0, 0, .3) !important;
 	border-color: var(--border) !important;
@@ -1203,18 +1140,6 @@ body:has(form[name="notif_opts"]) #cp-main .pagination {
 	font-size: 12px;
 }
 
-/* ===== Móvil ===== */
-@media (max-width: 700px) {
-	body:has(form[name="notif_opts"]) #cp-main h1.page-title { font-size: 24px; }
-	body:has(form[name="notif_opts"]) #cp-main table.table1 td,
-	body:has(form[name="notif_opts"]) #cp-main table.table1 thead th { padding: 10px 12px !important; }
-	body:has(form[name="notif_opts"]) .cp_notifs table.table1 td:nth-child(2) { white-space: normal; }
-}
-
-
-/* ==========================================================
-   TEMAS SUPERVISADOS  (/search?search_id=watchsearch)
-   ========================================================== */
 form[action*="search_id=watchsearch"] {
   --ac: var(--pj, var(--pc2));
   font-family: var(--pop), sans-serif;
@@ -1223,7 +1148,6 @@ form[action*="search_id=watchsearch"] {
 }
 form[action*="search_id=watchsearch"] * { box-sizing: border-box; }
 
-/* Quitar decoración del tema */
 form[action*="search_id=watchsearch"] .corners-top,
 form[action*="search_id=watchsearch"] .corners-bottom { display: none !important; }
 
@@ -1236,7 +1160,6 @@ form[action*="search_id=watchsearch"] .inner {
   box-shadow: none !important;
 }
 
-/* ===== Título ===== */
 form[action*="search_id=watchsearch"] h1.page-title {
   border: 0 !important;
   border-bottom: 1px solid var(--border) !important;
@@ -1250,7 +1173,6 @@ form[action*="search_id=watchsearch"] h1.page-title {
   padding: 0 0 8px !important;
 }
 
-/* ===== Tabla → tarjetas ===== */
 form[action*="search_id=watchsearch"] #memberlist,
 form[action*="search_id=watchsearch"] #memberlist tbody {
   display: block;
@@ -1278,7 +1200,6 @@ form[action*="search_id=watchsearch"] #memberlist tbody tr:hover {
   box-shadow: 0 8px 22px color-mix(in srgb, var(--ac) 12%, transparent);
 }
 
-/* Salto de línea entre cabecera de la tarjeta y la franja de datos */
 form[action*="search_id=watchsearch"] #memberlist tbody tr::after {
   content: "";
   order: 4;
@@ -1296,7 +1217,6 @@ form[action*="search_id=watchsearch"] #memberlist td {
   vertical-align: middle;
 }
 
-/* ---- Fila superior: icono · título · checkbox ---- */
 form[action*="search_id=watchsearch"] #memberlist td:nth-child(1) {
   order: 1;
   flex: 0 0 64px;
@@ -1351,7 +1271,6 @@ form[action*="search_id=watchsearch"] #memberlist td:nth-child(8) {
   justify-content: center;
 }
 
-/* ---- Franja inferior: datos con etiqueta ---- */
 form[action*="search_id=watchsearch"] #memberlist td:nth-child(n+3):nth-child(-n+7) {
   padding: 11px 18px 12px;
   background: rgba(0, 0, 0, .25) !important;
@@ -1369,7 +1288,6 @@ form[action*="search_id=watchsearch"] #memberlist td:nth-child(7) {
   text-align: right;
 }
 
-/* Etiquetas pequeñas encima de cada dato */
 form[action*="search_id=watchsearch"] #memberlist td:nth-child(n+3):nth-child(-n+7)::before {
   display: block;
   margin-bottom: 2px;
@@ -1407,7 +1325,6 @@ form[action*="search_id=watchsearch"] #memberlist td:nth-child(n+5) a.gensmall {
 }
 form[action*="search_id=watchsearch"] #memberlist td:nth-child(7) img { vertical-align: middle; margin-left: 4px; opacity: .7; }
 
-/* ---- Checkbox personalizado ---- */
 form[action*="search_id=watchsearch"] #memberlist input[type="checkbox"] {
   appearance: none;
   -webkit-appearance: none;
@@ -1438,7 +1355,6 @@ form[action*="search_id=watchsearch"] #memberlist input[type="checkbox"]:checked
 }
 form[action*="search_id=watchsearch"] #memberlist input[type="checkbox"]:checked::after { transform: scale(1); }
 
-/* ===== Marcar todos / Desmarcar todos ===== */
 form[action*="search_id=watchsearch"] p.right-box {
   margin: 6px 0 14px;
   text-align: right;
@@ -1459,7 +1375,6 @@ form[action*="search_id=watchsearch"] p.right-box a {
 }
 form[action*="search_id=watchsearch"] p.right-box a:hover { border-color: var(--ac); color: var(--l1); }
 
-/* Flecha "volver arriba" */
 form[action*="search_id=watchsearch"] > p.right-box { margin: 6px 0; }
 form[action*="search_id=watchsearch"] > p.right-box a {
   padding: 0;
@@ -1467,8 +1382,6 @@ form[action*="search_id=watchsearch"] > p.right-box a {
   border: 0;
   border-radius: 0;
 }
-
-/* ===== Botón principal ===== */
 
 form[action*="search_id=watchsearch"] input.button1 {
   padding: 8px 22px !important;
@@ -1489,13 +1402,9 @@ form[action*="search_id=watchsearch"] input.button1:hover {
 
 form[action*="search_id=watchsearch"] .pagination { margin: 10px 0; color: var(--l2); font-size: 12px; }
 
-/* ===== Jumpbox (fuera del form) ===== */
 body:has(form[action*="search_id=watchsearch"]) form[name="jumpbox"] {
 display:none;
 }
-
-
-/* ===== SOLO EN /search?search_id=watchsearch ===== */
 
 body:has(form[action*="search_id=watchsearch"]) #tabs ul {
 	display: flex !important;
@@ -1540,16 +1449,12 @@ body:has(form[action*="search_id=watchsearch"]) #tabs li a:hover {
   border-color: var(--pc2);
 }
 
-/* Pestaña activa */
 body:has(form[action*="search_id=watchsearch"]) #tabs li.activetab a {
 background: var(--pc) !important;
   border-color: var(--pc2) !important;
   color: var(--l1) !important;
 }
 
-/* ===== SOLO EN LA PESTAÑA FIRMA ===== */
-
-/* Tabs */
 body:has(#parent_editor_simple) #tabs ul {
 	display: flex !important;
 	flex-wrap: wrap;
@@ -1596,10 +1501,9 @@ body:has(#parent_editor_simple) #tabs li.activetab a {
   color: var(--l1)!important;
 }
 
-/* Ancho del editor */
 body:has(#parent_editor_simple) #message-box {
 	width: 100% !important;
-	max-width: 900px !important; /* cambia este valor */
+	max-width: 900px !important; 
 	margin-left: auto !important;
 	margin-right: auto !important;
 	float: none !important;
@@ -1616,9 +1520,6 @@ body:has(#parent_editor_simple) #textarea_content .sceditor-container iframe {
 	max-width: 100% !important;
 	box-sizing: border-box;
 }
-
-
-/* ===== SOLO EN /search?search_id=watchsearch ===== */
 
 body:has(form[action*="search_id=watchsearch"]) #tabs ul {
 	display: flex !important;
@@ -1658,16 +1559,12 @@ body:has(form[action*="search_id=watchsearch"]) #tabs li a span {
 	background: none !important;
 }
 
-
-/* Pestaña activa */
 body:has(form[action*="search_id=watchsearch"]) #tabs li.activetab a {
 background: var(--pc) !important;
   border-color: var(--pc2) !important;
   color: var(--l1) !important;
 }
 
-/*Insta*/
-/* BASE · PERFIL */
 .mute-perfil,.mute-post{
 --mute-bc:var(--colormutegram,var(--pj));
 --mute-rl:color-mix(in srgb,var(--l2) 35%,var(--border));
@@ -1689,7 +1586,6 @@ font:300 13px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;
 .mute-perfil-cap,.mute-post-cap{width:700px;max-width:100%;margin:0 auto 12px;font:300 12px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;color:var(--l3)}
 .mute-perfil-cap b,.mute-post-cap b{display:block;color:var(--l1);font-weight:500;font-size:14px}
 
-/* PERFIL · ELEMENTOS GENERALES */
 .mute-perfil-icon{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}
 .mute-perfil-st{display:inline-block;width:9px;height:12px;background:var(--mute-bc);clip-path:path('M4.5 0C4.9 3.4 5.9 4.8 9 5.7 5.9 6.6 4.9 8 4.5 12 4.1 8 3.1 6.6 0 5.7 3.1 4.8 4.1 3.4 4.5 0Z');filter:drop-shadow(0 0 4px var(--mute-bc))}
 .mute-perfil-ring {
@@ -1705,7 +1601,6 @@ font:300 13px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;
 .mute-perfil-btn.mute-perfil-primary:hover{filter:brightness(1.15)}
 .mute-perfil-btn[aria-pressed=true]{background:var(--g2);color:var(--mute-bc);border-color:color-mix(in srgb,var(--mute-bc) 50%,var(--border))}
 
-/* PERFIL · CABECERA */
 .mute-perfil-top{display:flex;align-items:center;justify-content:space-between;padding:20px 32px 0}
 .mute-perfil-logo{display:flex;align-items:center;gap:8px;font:italic 500 24px/1 var(--mute-rs)}
 .mute-perfil-k{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute-bc)}
@@ -1724,7 +1619,6 @@ font:300 13px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;
 .mute-perfil-bio p{margin:1px 0;color:color-mix(in srgb,var(--l1) 82%,var(--g3));font-size:12.5px;line-height:1.65}
 .mute-perfil-bio a{color:var(--mute-bc)}
 
-/* PERFIL · HISTORIAS */
 .mute-perfil-highlights {
 	display: flex;
 	gap: 15px;
@@ -1741,14 +1635,12 @@ font:300 13px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;
 .mute-perfil-highlight .mute-perfil-icon{width:22px;height:22px}
 .mute-perfil-highlight.mute-perfil-new i{border-style:dashed;color:var(--l3)}
 
-/* PERFIL · PESTAÑAS */
 .mute-perfil-tabs{display:flex;justify-content:center;gap:44px;border-top:1px solid var(--border)}
 .mute-perfil-tabs button{display:flex;align-items:center;gap:8px;padding:14px 4px 12px;margin-top:-1px;border-top:1px solid transparent;color:var(--l2);font-size:11px;letter-spacing:.16em;text-transform:uppercase;transition:color .2s}
 .mute-perfil-tabs button:hover{color:var(--l3)}
 .mute-perfil-tabs button[aria-selected=true]{color:var(--l1);border-top-color:var(--mute-bc)}
 .mute-perfil-tabs .mute-perfil-icon{width:15px;height:15px}
 
-/* PERFIL · CUADRÍCULA */
 .mute-perfil-grid {
 	display: flex;
 	flex-wrap: wrap;
@@ -1775,7 +1667,6 @@ font:300 13px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;
 .mute-perfil-b8{background-image:var(--p3);background-position:50% 55%;background-size:230%}
 .mute-perfil-b9{background:linear-gradient(145deg,#2a2a2a,#0f0f0f)}
 
-/* PUBLICACIÓN · ELEMENTOS GENERALES */
 .mute-post {
 	--mute-bc: var(--colormutegram,var(--espi));
 	--mute-rl: color-mix(in srgb,var(--l2) 35%,var(--border));
@@ -1783,7 +1674,6 @@ font:300 13px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;
 	display: flex;
 	height: 540px;
 }
-
 
 .mute-post-media br {
 	display: none;
@@ -1795,7 +1685,6 @@ font:300 13px/1.6 var(--pop,'Poppins'),system-ui,sans-serif;
 .mute-post-btn:hover{border-color:var(--mute-bc)}
 .mute-post-btn[aria-pressed=true]{background:var(--g2);color:var(--mute-bc);border-color:color-mix(in srgb,var(--mute-bc) 50%,var(--border))}
 
-/* PUBLICACIÓN · CARRUSEL */
 .mute-post-media {
     position: relative;
     overflow: hidden;
