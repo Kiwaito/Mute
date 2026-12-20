@@ -50,12 +50,12 @@
   font-size:0!important;
   line-height:0;
   overflow:hidden;
-  animation:nvPulse 1.6s ease-in-out infinite;
+  animation:elpulso 1.6s ease-in-out infinite;
   transition:transform .2s ease-out,opacity .2s ease-out;
 }
 .unread_count::after{content:none!important}
 .unread_count:empty{transform:scale(0);opacity:0;animation:none}
-@keyframes nvPulse{50%{transform:scale(1.25);opacity:.75}}
+@keyframes elpulso{50%{transform:scale(1.25);opacity:.75}}
  
 #notiffi_panel{
   position:absolute;
@@ -622,7 +622,7 @@ span.new-message{
   background:var(--espi);
   box-shadow:0 0 0 2px var(--g1),0 0 10px var(--espi);
   font-size:0;
-  animation:nvPulse 1.6s ease-in-out infinite;
+  animation:elpulso 1.6s ease-in-out infinite;
 }
 span.new-message::before,span.new-message::after{content:none!important;display:none!important}
 
